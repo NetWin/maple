@@ -4,6 +4,8 @@
   "compilerOptions": {
     "experimentalDecorators": true,
     "importHelpers": true,
+    // The Angular builder turns noEmit off, and allowImportingTsExtensions then requires this option
+    "rewriteRelativeImportExtensions": true,
     "paths": {
       "@netwin/maple": ["../../packages/maple/src/index.ts"]
     }
